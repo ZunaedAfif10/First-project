@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* shared style */
+
+.font-open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.logo h2{
+    font-size: 43.2px;
+    font-weight: 900;
+}
+
+.color-orange {
+    color: #FD6E0A;
+}
+
+.btn{
+    background-color: #FD6E0A;
+    border: none;
+    padding: 17.5px 33.5px;
+    border-radius: 5px;
+    font-size: 19.2px;
+    font-weight: bold;
+    color: white;
+}
+
+/* main style */
+header{
+    background-color: #FFF8F3;
+    padding-top: 48px;
+}
+
+nav{
+    width: 71%;
+    max-width: 1094.4px;
+    /* border: 1px solid red; */
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 48.4px;
+}
+
+nav .menu a{
+    font-size: 19.2px;
+    color: #474747;
+    text-decoration: none;
+}
+
